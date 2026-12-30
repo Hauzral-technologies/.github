@@ -1,5 +1,7 @@
 # Hauzral Technologies
 
+**2026 Wrapped:** [Explore all 22 projects and demos](https://github.com/Hauzral-technologies/.github/blob/main/2026-wrapped.md). 🇰🇪
+
 **Custom software, web platforms and AI-powered automation for businesses in Kenya.**
 
 Hauzral Technologies was founded by [Kevin Kipkoech Kimutai](https://github.com/kevin-10x), a software engineering student at the University of Eastern Africa, Baraton. We focus on practical digital solutions that help businesses simplify operations, improve their online presence and automate repetitive work.
